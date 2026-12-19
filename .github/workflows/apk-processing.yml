@@ -1,0 +1,19 @@
+name: APK processing scaffold
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scaffold:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Confirm scaffold only
+        run: |
+          echo "No APK is accepted or processed by this workflow yet."
+          echo "Configure authentication, isolation, storage, and validation before implementation."
