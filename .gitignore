@@ -3,16 +3,26 @@ bin-debug/
 bin-release/
 [Oo]bj/
 [Bb]in/
-
-# Other files and folders
 .settings/
 
-# Executables
+# Executables and Android packages
 *.swf
 *.air
 *.ipa
 *.apk
+*.aab
+*.dex
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Secrets and signing material
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.pem
+*.p12
+
+# Build output
+build/
+dist/
+.gradle/
